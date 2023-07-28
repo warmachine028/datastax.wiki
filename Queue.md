@@ -23,27 +23,52 @@ Queue(capacity=10) # ✅
 ```
 
 ### 1.3 _is_full_
-- Takes no arguments
-- This method returns whether a queue's List has length equal to the capacity.
+- Takes no arguments.
+- Returns True if queue is full.
 ```python
 Queue(capacity=0).is_full() # True
 Queue(capacity=10).is_full() # False
 ```
 
 ### 1.4 _is_empty_
-- Takes no arguments
-- This method returns whether a queue's List has length equal to 0.
+- Takes no arguments.
+- Returns True if queue is empty.
 ```python
 Queue(capacity=0).is_empty() # True
 Queue(capacity=10).is_empty() # True
 ```
 
 ### 1.5 _enqueue_
-- Takes an argument of any type
+- Takes 1 argument of any type and inserts it in the end of the collection.
 - Returns 0 on successful enqueue operation.
-- Raises OverFlowError if queue is full
+- Raises `OverFlowError` if queue is found full.
 ```python
-Queue().enqueue(10) # ✅ 0
+Queue().enqueue(10) # 0 ✅
 Queue(capacity=0).enqueue(10) # ❌ OverFlowError: Queue is already full, can't perform ENQUEUE ...
 ```
 
+### 1.6 _dequeue_
+- Takes no arguments and removes 1 item from the beginning of the collection.
+- Returns the item of successful dequeue operation.
+- Raises `UnderFlowError` if queue is found empty.
+```python
+q = Queue() 
+q.enqueue(10) # 0
+q.dequeue()   # 10 ✅
+
+---
+
+Queue(capacity=0).dequeue() # ❌ UnderFlowError: Queue is already empty, can't perform DEQUEUE ...
+
+```
+
+### 1.7 _len_
+- Overrides `__len__` method of parent class _`object`_
+- Returns an integer value defining the length of the queue.
+
+```python
+q = Queue(capacity=0)
+q.enqueue(10)
+len(q) # 1 ✅
+q.__len__() # 1 ⚠️ Not a python convention, hence usage of wrapper function like len() is suggested.
+```
