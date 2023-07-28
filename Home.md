@@ -3,9 +3,11 @@ A collection of manuals related to using the [dataStax Python Package](https://p
 It is a simple yet powerful data Structure visualizer. 
 
 ## Modules Available:
-1. [Arrays](https://github.com/warmachine028/datastax/wiki/Arrays)
-2. [Lists](https://github.com/warmachine028/datastax/wiki/Lists)
-3. [Trees](https://github.com/warmachine028/datastax/wiki/Trees)
+1. [Nodes](https://github.com/warmachine028/datastax/wiki/Nodes)
+2. [Arrays](https://github.com/warmachine028/datastax/wiki/Arrays)
+3. [Lists](https://github.com/warmachine028/datastax/wiki/Lists)
+4. [Trees](https://github.com/warmachine028/datastax/wiki/Trees)
+5. [Tables]((https://github.com/warmachine028/datastax/wiki/Tables)
 
 ## Why to use dataStax?
 - Datastax provides you with custom modules like Trees and static arrays which are not available by python built-in libraries.
