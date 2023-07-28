@@ -12,4 +12,3 @@ This page tells how to navigate through Arrays package of dataStax library.
 1. [**Queue**](https://github.com/warmachine028/datastax/wiki/Queue)
 2. [**Stack**](https://github.com/warmachine028/datastax/wiki/Stack)
 3. [**PriorityQueue**](https://github.com/warmachine028/datastax/wiki/PriorityQueue)
-
