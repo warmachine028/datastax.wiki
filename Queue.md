@@ -4,6 +4,10 @@
 - Also provides optional functionality like peek used to view item to be dequeued next.
 - Implemented using a python List in this module
 
+### Usage
+```
+from datastax.Arrays import Queue
+```
 
 ### 1.1 Method signatures and Class Hierarchy
 ```python
