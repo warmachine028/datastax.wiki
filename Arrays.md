@@ -9,7 +9,7 @@ This page tells how to navigate through Arrays package of dataStax library.
   - To retrieve the nth item: we can use the formula: starting_address + n * size_of_item
 
 ## Modules in Arrays:
-1. [**Queue**](#queue)
+1. [**Queue**](https://github.com/warmachine028/datastax/wiki/Queue)
 - [Stack](https://github.com/warmachine028/datastax/blob/main/datastax/Arrays/Stack.py)
 [PriorityQueue](https://github.com/warmachine028/datastax/blob/main/datastax/Arrays/PriorityQueue.py)
 - 
