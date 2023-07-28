@@ -42,9 +42,9 @@
   - [4.13 SumSegmentTree]()
   - [4.14 MinSegmentTree]()
 - [5. Nodes](https://github.com/warmachine028/datastax/wiki/Trees)
-  - [5.1 AbstractNodes]
-    - [5.1.1 Node]
-    - [5.1.2 DoublyNode]
+  - [5.1 AbstractNodes]()
+    - [5.1.1 Node]()
+    - [5.1.2 DoublyNode]()
     - [5.1.3 TreeNode](https://github.com/warmachine028/datastax/wiki/Abstract/TreeNode)
     - [5.1.4 HuffmanNode](https://github.com/warmachine028/datastax/wiki/Abstract/HuffmanNode)
     - [5.1.5 RedBlackNode](https://github.com/warmachine028/datastax/wiki/Abstract/RedBlackNode)
@@ -58,6 +58,6 @@
   - [5.7 SplayNode]()
   - [5.8 HeapNode]()
  - [6. Tables]()
-  - [6.1 AbstractTables]()
-    - [6.1.1 HuffmanTable]()
- - [6.2 HuffmanTable]()
+   - [6.1 AbstractTables]()
+     - [6.1.1 HuffmanTable]()
+   - [6.2 HuffmanTable]()
