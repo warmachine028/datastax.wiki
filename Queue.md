@@ -1,6 +1,9 @@
 ## Introduction
-- A queue is a linear data-structure which follows [FIFO](https://en.wikipedia.org/wiki/FIFO) principle
-- In this module a queue is implemented using a python List
+- A [queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)) is a linear data-structure which follows [FIFO](https://en.wikipedia.org/wiki/FIFO) principle
+- Provides basic functionalities like enqeue to insert items and dequeue to remove items.
+- Also provides optional functionality like peek used to view item to be dequeued next.
+- Implemented using a python List in this module
+
 
 ### 1.1 Method signatures and Class Hierarchy
 ```python
@@ -10,7 +13,6 @@ class Queue(AbstractQueue):
     def is_empty(self) -> bool: ...
     def enqueue(self, item: Any) -> int: ...
     def dequeue(self) -> Any: ...
-    def __len__(self) -> int: ...
     def peek(self) -> Any: ...
 ```
 
@@ -62,13 +64,4 @@ Queue(capacity=0).dequeue() # ❌ UnderFlowError: Queue is already empty, can't 
 
 ```
 
-### 1.7 _len_
-- Overrides `__len__` method of parent class _`object`_
-- Returns an integer value defining the length of the queue.
-
-```python
-q = Queue(capacity=0)
-q.enqueue(10)
-len(q) # 1 ✅
-q.__len__() # 1 ⚠️ Not a python convention, hence usage of wrapper function like len() is suggested.
-```
+### 1.7 _peek_
