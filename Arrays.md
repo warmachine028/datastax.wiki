@@ -10,7 +10,7 @@ This page tells how to navigate through Arrays package of dataStax library.
 
 ## Modules in Arrays:
 1. [**Queue**](https://github.com/warmachine028/datastax/wiki/Queue)
-- [Stack](https://github.com/warmachine028/datastax/blob/main/datastax/Arrays/Stack.py)
-[PriorityQueue](https://github.com/warmachine028/datastax/blob/main/datastax/Arrays/PriorityQueue.py)
+2. [**Stack**](https://github.com/warmachine028/datastax/wiki/Stack)
+3. [**PriorityQueue**](https://github.com/warmachine028/datastax/wiki/PriorityQueue)
 - 
 
