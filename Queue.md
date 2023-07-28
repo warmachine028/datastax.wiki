@@ -41,7 +41,7 @@ Queue(capacity=10).is_empty() # True
 ```
 
 ### 1.5 _enqueue_
-- Takes 1 argument of any type and inserts it in the end of the collection.
+- Takes 1 argument of any type and inserts it in the end of the queue.
 - Returns 0 on successful enqueue operation.
 - Raises `OverFlowError` if queue is found full.
 ```python
@@ -50,12 +50,12 @@ Queue(capacity=0).enqueue(10) # ❌ OverFlowError: Queue is already full, can't 
 ```
 
 ### 1.6 _dequeue_
-- Takes no arguments and removes 1 item from the beginning of the collection.
+- Takes no arguments and removes 1 item from the beginning of the queue.
 - Returns the item of successful dequeue operation.
 - Raises `UnderFlowError` if queue is found empty.
 ```python
 q = Queue() 
-q.enqueue(10) # 0
+q.enqueue(10) 
 q.dequeue()   # 10 ✅
 
 ---
@@ -65,3 +65,15 @@ Queue(capacity=0).dequeue() # ❌ UnderFlowError: Queue is already empty, can't 
 ```
 
 ### 1.7 _peek_
+- Takes no arguments and returns the item from the beginning of the queue.
+- returns `QUEUE EMPTY` if queue not found
+```python
+q = Queue() 
+q.enqueue(10)
+q.peek() # 10 
+
+---
+
+q.dequeue()
+q.peek() # 'QUEUE EMPTY'
+```
