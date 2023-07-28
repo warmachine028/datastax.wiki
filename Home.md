@@ -1,4 +1,4 @@
-# dataStax wiki!
+# dataStax wiki
 A collection of manuals related to using the [dataStax Python Package](https://pypi.org/project/datastax).
 It is a simple yet powerful data Structure visualizer. 
 
