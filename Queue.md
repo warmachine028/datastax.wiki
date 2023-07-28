@@ -5,7 +5,7 @@
 - Implemented using a python List in this module
 
 ### Usage
-```
+```python
 from datastax.Arrays import Queue
 ```
 
