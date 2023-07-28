@@ -2,7 +2,7 @@
 - A [queue](https://en.wikipedia.org/wiki/Queue_(abstract_data_type)) is a linear data-structure which follows [FIFO](https://en.wikipedia.org/wiki/FIFO) principle
 - Provides basic functionalities like enqeue to insert items and dequeue to remove items.
 - Also provides optional functionality like peek used to view item to be dequeued next.
-- Implemented using a python List in this module
+- Implemented the queue using a _python List_ as an **Array** in this module to demonstrate how queue implementation works with static arrays.
 
 ### Usage
 ```python
