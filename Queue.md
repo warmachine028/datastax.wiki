@@ -1,5 +1,5 @@
 ## Introduction
-- A queue is a linear collection of items which follows [FIFO](https://en.wikipedia.org/wiki/FIFO) principle
+- A queue is a linear data-structure which follows [FIFO](https://en.wikipedia.org/wiki/FIFO) principle
 - In this module a queue is implemented using a python List
 
 ### 1.1 Method signatures and Class Hierarchy
