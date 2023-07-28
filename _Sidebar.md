@@ -1,13 +1,45 @@
-1 Table of Contents  
-  1.1 Home  
-  1.2 Arrays  
-    1.2.1 AbstractArrays  
-      1.2.1.1 Array  
-      1.2.1.2 Queue  
-      1.2.1.3 Stack  
-    1.2.2 Queue  
-    1.2.3 Stack  
-    1.2.4 PriorityQueue  
-  1.3 Lists  
-    1.3.1 AbstractLists  
-  1.4 Trees  
+# Table of Contents
+- [1. Home](#home)  
+- [2. Arrays](#arrays)  
+  - [2.1 AbstractArrays](#abstractarrays)  
+    - [2.1.1 Array](#array)  
+    - [2.1.2 Queue](#queue)  
+    - [2.1.3 Stack](#stack)  
+  - [2.2 Queue](#queue)  
+  - [2.3 Stack](#stack)  
+  - [2.4 PriorityQueue](#priorityqueue)  
+- [3. Lists](#lists)  
+  - [3.1 AbstractLists](#abstractlists)
+    - [3.1.1 Node](#node)
+    - [3.1.2 DoublyNode](#doublenode)
+    - [3.1.3 LinkedList](#linkedlist)
+    - [3.1.4 DoublyLinkedList](#doublylinkedlist)
+    - [3.1.5 CircularLinkedList](#circularlinkedlist)
+    - [3.1.6 DoublyCircularList](#doublycircularlist)
+    - [3.1.7 Queue](#queue)
+  - [3.2 Node](#node)
+  - [3.3 DoublyNode](#doublenode)
+  - [3.4 LinkedList](#linkedlist)
+  - [3.5 DoublyLinkedList](#doublylinkedlist)
+  - [3.6 CircularLinkedList](#circularlinkedlist)
+  - [3.7 DoublyCircularList](#doublycircularlist)
+  - [3.8 Queue](#queue)
+  - [3.9 LRU Cache](#lrucache)
+- [4. Trees](#trees)  
+  - [4.1 AbstractNodes](#abstractnodes)
+    - [4.1.1 TreeNode](#treenode)
+    - [4.1.2 HuffmanNode](#huffmannode)
+    - [4.1.3 RedBlackNode](#redblacknode)
+    - [4.1.4 SegmentNode](#segmentnode)
+    - [4.1.5 ThreadedNode](#threadednode)
+  - [4.2 AbstractTrees](#abstracttrees)
+    - [4.2.1 BinaryTree](#binarytree)
+    - [4.2.2 HuffmanTree](#huffmantree)
+    - [4.2.3 RedBlackTree](#redblacktree)
+    - [4.2.4 SegmentTree](#segmenttree)
+    - [4.2.5 ThreadedBinaryTree](#threadedbinarytree)
+  - [4.3 TreeNode](#treenode)
+  - [4.4 BinaryTree](#binarytree)
+  - [4.5 BinarySearchTree](#binarysearchtree)
+  - [4.6 RedBlackNode](#redblacknode)
+  - [4.7 RedBlackTree](#redblacktree)
