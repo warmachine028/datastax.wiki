@@ -5,7 +5,7 @@
     - [2.1.1 Array](https://github.com/warmachine028/datastax/wiki/Abstract/Array)  
     - [2.1.2 Queue](https://github.com/warmachine028/datastax/wiki/Abstract/Queue)  
     - [2.1.3 Stack](https://github.com/warmachine028/datastax/wiki/Abstract/Stack)  
-  - [2.2 Queue](https://github.com/warmachine028/datastax/wiki/Queue)  
+  - [2.2 Queue](https://github.com/warmachine028/datastax/wiki/Queue(Arrays))  
   - [2.3 Stack](https://github.com/warmachine028/datastax/wiki/Stack)  
   - [2.4 PriorityQueue](https://github.com/warmachine028/datastax/wiki/PriorityQueue)  
 - [3. Lists](https://github.com/warmachine028/datastax/wiki/Lists)  
