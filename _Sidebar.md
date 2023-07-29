@@ -35,7 +35,7 @@
   - [4.6 SplayTree]()  
   - [4.7 HeapTree]()
   - [4.8 MinHeapTree]()
-  - [4.9 HuffmanTable]()
+  - [4.9 HuffmanTree]()
   - [4.10 FibonacciTree]()
   - [4.11 ExpressionTree]()
   - [4.12 SumSegmentTree]()
