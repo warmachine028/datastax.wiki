@@ -21,7 +21,7 @@ It is a simple yet powerful data Structure visualizer.
 - Hence displaying logic is abstracted from the actual functional logic to help debug faster.
 - The interfaces of each dataStructure inside `Abstract` directories contains the following:
   - Abstract methods to be implemented by the concrete Class
-  - Concrete Methods which can be overridden from `object` super class in python especially __str__
+  - Concrete Methods which can be overridden from `object` super class in python especially `__str__`
   - properties 
   - private attributes
   
