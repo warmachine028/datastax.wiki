@@ -32,9 +32,9 @@ PriorityQueue(capacity=10) # ✅
 PriorityQueue(custom_comparator=lambda car1, car2: car1 if car1.topSpeed > car2.topSpeed else car2) # ✅
 PriorityQueue(capacity=5, custom_comparator=lambda c1, c2: c1 if c1.age > c2.age else c2) # ✅
 ```
-
+### Example: 🏁🚩
 ```python
-# Example: 🏁🚩
+
 from dataclasses import dataclass
 import random
 
@@ -58,7 +58,7 @@ for age in ages: pq.enqueue(Person(age))
 ### 1.4 _dequeue_
 - Takes no arguments and removes 1 item from the according to its priority determined by `comparator`.
 ```python
-while pq: print(pq.dequeue().age, end=', ') # ✅ 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 
-                      # OR 🧭
 while not pq.is_empty(): print(pq.dequeue().age, end=', ') # ✅ 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 
+                     # OR 🧭
+while pq: print(pq.dequeue().age, end=', ') # ✅ 9, 8, 7, 6, 5, 4, 3, 2, 1, 0, 
 ```
