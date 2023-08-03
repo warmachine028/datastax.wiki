@@ -60,11 +60,8 @@ Queue(capacity=0).enqueue(10) # ❌ OverflowError: Queue is already full, can't 
 ```python
 q = Queue() 
 q.enqueue(10) 
-q.dequeue()   # 10 ✅
-
----
-
-Queue(capacity=0).dequeue() # ❌ UnderflowError: Queue is already empty, can't perform DEQUEUE ...
+q.dequeue() # 10 ✅
+q.dequeue() # ❌ UnderflowError: Queue is already empty, can't perform DEQUEUE ...
 
 ```
 
