@@ -1,8 +1,8 @@
 ## Introduction
 - A [stack](https://en.wikipedia.org/wiki/Stack_(abstract_data_type)) is a linear data-structure which follows [LIFO](https://en.wikipedia.org/wiki/LIFO) principle
 - Provides basic functionalities like push to insert items and pop to remove items.
-- Also provides optional functionality like peek used to view item to be dequeued next.
-- Implemented the queue using a _python List_ as an **Array** in this module to demonstrate how queue implementation works with static arrays.
+- Also provides optional functionality like peek used to view item to be popped next.
+- Implemented the stack using a _python List_ as an **Array** in this module to demonstrate how stack implementation works with static arrays.
 
 ### Usage
 ```python
@@ -22,9 +22,9 @@ class Stack(AbstractStack):
 
 ### 1.2 Constructor
 - Takes optional capacity as a keyword Argument
-- If not passed, the queue has [_maxsize_](https://docs.python.org/3/library/sys.html) capacity
+- If not passed, the stack has [_maxsize_](https://docs.python.org/3/library/sys.html) capacity
 ```python
-Stack(10) # ❌ TypeError: Queue takes 1 positional argument but 2 were given
+Stack(10) # ❌ TypeError: Stack takes 1 positional argument but 2 were given
 Stack(capacity=10) # ✅
 ```
 
@@ -45,12 +45,12 @@ Stack(capacity=10).is_empty() # True
 ```
 
 ### 1.5 _push_
-- Takes 1 argument of any type and inserts it in the end of the queue.
-- Returns 0 on successful enqueue operation.
-- Raises `OverflowError` if queue is found full.
+- Takes 1 argument of any type and inserts it in the end of the stack.
+- Returns 0 on successful push operation.
+- Raises `OverflowError` if stack is found full.
 ```python
-Queue().enqueue(10) # 0 ✅
-Queue(capacity=0).enqueue(10) # ❌ OverfowError: Queue is already full, can't perform ENQUEUE ...
+Stack().push(10) # 0 ✅
+Stack(capacity=0).push(10) # ❌ OverflowError: Queue is already full, can't perform ENQUEUE ...
 ```
 
 ### 1.6 _dequeue_
