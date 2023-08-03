@@ -50,34 +50,31 @@ Stack(capacity=10).is_empty() # True
 - Raises `OverflowError` if stack is found full.
 ```python
 Stack().push(10) # 0 ✅
-Stack(capacity=0).push(10) # ❌ OverflowError: Queue is already full, can't perform ENQUEUE ...
+Stack(capacity=0).push(10) # ❌ OverflowError: Stack is already full, can't perform PUSH ...
 ```
 
-### 1.6 _dequeue_
-- Takes no arguments and removes 1 item from the beginning of the queue.
-- Returns the item of successful dequeue operation.
-- Raises `UnderflowError` if queue is found empty.
+### 1.6 _pop_
+- Takes no arguments and removes 1 item from the top of the stack.
+- Returns the item of successful pop operation.
+- Raises `UnderflowError` if stack is found empty.
 ```python
-q = Queue() 
-q.enqueue(10) 
-q.dequeue()   # 10 ✅
-
----
-
-Queue(capacity=0).dequeue() # ❌ UnderflowError: Queue is already empty, can't perform DEQUEUE ...
+s = Stack() 
+s.push(10) 
+s.pop() # 10 ✅
+s.pop() # ❌ UnderflowError: Stack is already empty, can't perform POP ...
 
 ```
 
 ### 1.7 _peek_
-- Takes no arguments and returns the item from the beginning of the queue.
-- returns `QUEUE EMPTY` if queue not found
+- Takes no arguments and returns the item from the top of the stack.
+- returns `STACK EMPTY` if stack is found empty
 ```python
-q = Queue() 
-q.enqueue(10)
-q.peek() # 10 
+s = Stack() 
+s.push(10)
+s.peek() # 10 
 
 ---
 
-q.dequeue()
-q.peek() # 'QUEUE EMPTY'
+s.pop()
+s.peek() # 'STACK EMPTY'
 ```
