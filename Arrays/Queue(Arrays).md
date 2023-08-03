@@ -70,7 +70,7 @@ Queue(capacity=0).dequeue() # ❌ UnderflowError: Queue is already empty, can't 
 
 ### 1.7 _peek_
 - Takes no arguments and returns the item from the beginning of the queue.
-- returns `QUEUE EMPTY` if queue not found
+- returns `QUEUE EMPTY` if queue is found empty
 ```python
 q = Queue() 
 q.enqueue(10)
