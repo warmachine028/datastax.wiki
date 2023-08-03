@@ -25,8 +25,14 @@ class Node(AbstractNode):
 Node(10) # ✅
 Node(None) # ✅
 Node("string") # ✅
-Node(10, Node(20)) # ✅
-Node(10, _next=Node(20)) # ✅
-Node(10, _next=None) # ✅
 Node(10, None) # ✅
+Node(None, None) # ✅
+Node(10, Node(20)) # ✅
+Node(data=10, _next=Node(20)) # ✅
+Node(10, _next=None) # ✅
+Node(_next=None, data=10) # ✅
+
+Node() # ❌ TypeError: Node missing 1 required positional argument: 'data'
+Node(10, 20) # ❌ TypeError: The 'next' parameter must be an instance of Node
+Node(_next=10) # ❌ TypeError: Node missing 1 required positional argument: 'data'
 ```
