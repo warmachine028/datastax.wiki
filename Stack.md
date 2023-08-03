@@ -21,7 +21,7 @@ class Stack(AbstractStack):
 ```
 
 ### 1.2 Constructor
-- Takes optional capacity as a keyword Argument
+- Takes optional parameter capacity as a keyword Argument
 - If not passed, the stack has [_maxsize_](https://docs.python.org/3/library/sys.html) capacity
 ```python
 Stack(10) # ❌ TypeError: Stack takes 1 positional argument but 2 were given
