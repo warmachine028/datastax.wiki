@@ -47,16 +47,16 @@ Queue(capacity=10).is_empty() # True
 ### 1.5 _enqueue_
 - Takes 1 argument of any type and inserts it in the end of the queue.
 - Returns 0 on successful enqueue operation.
-- Raises `OverFlowError` if queue is found full.
+- Raises `OverflowError` if queue is found full.
 ```python
 Queue().enqueue(10) # 0 ✅
-Queue(capacity=0).enqueue(10) # ❌ OverFlowError: Queue is already full, can't perform ENQUEUE ...
+Queue(capacity=0).enqueue(10) # ❌ OverflowError: Queue is already full, can't perform ENQUEUE ...
 ```
 
 ### 1.6 _dequeue_
 - Takes no arguments and removes 1 item from the beginning of the queue.
 - Returns the item of successful dequeue operation.
-- Raises `UnderFlowError` if queue is found empty.
+- Raises `UnderflowError` if queue is found empty.
 ```python
 q = Queue() 
 q.enqueue(10) 
@@ -64,7 +64,7 @@ q.dequeue()   # 10 ✅
 
 ---
 
-Queue(capacity=0).dequeue() # ❌ UnderFlowError: Queue is already empty, can't perform DEQUEUE ...
+Queue(capacity=0).dequeue() # ❌ UnderflowError: Queue is already empty, can't perform DEQUEUE ...
 
 ```
 
