@@ -4,6 +4,11 @@
 - Used with data-structures like Lists, preferably LinkedLists
 - It is a basic unit block and can hold any data type along with a reference to its next Node.
 
+## Usage
+```python
+from datastax.Nodes import Node
+```
+
 ## 1.1 Method signatures and Class Hierarchy
 ```python
 class Node(AbstractNode):
