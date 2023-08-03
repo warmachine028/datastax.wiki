@@ -50,7 +50,7 @@ random.shuffle(ages)
 ```
 ### 1.3 _enqueue_
 - Takes 1 argument of any type and inserts it according to its priority `comparator`.
-```
+```python
 pq = PriorityQueue(capacity=population, custom_comparator=lambda p1, p2: p1 if p1.age > p2.age else p2)
 for age in ages: pq.enqueue(Person(age))
 ```
